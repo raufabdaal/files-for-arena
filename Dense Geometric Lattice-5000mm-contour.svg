@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 5000 3392.857" width="5000mm" height="3392.857mm">
+  <g id="outer_perimeter" fill="none" stroke="#FF0000" stroke-width="0.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none">
+    <path stroke-dasharray="none" d="M430.602 2883.674H4578.326V518.111H430.602Z" />
+  </g>
+  <g id="inner_pockets" fill="none" stroke="#0000FF" stroke-width="0.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none">
+    <path stroke-dasharray="none" d="M3779.072 564.59L3544.546 1624.718L3307.688 564.59Z" />
+    <path stroke-dasharray="none" d="M2741.125 564.59L2506.6 1624.718L2269.742 564.59Z" />
+    <path stroke-dasharray="none" d="M1703.179 564.59L1468.654 1624.718L1231.795 564.59Z" />
+    <path stroke-dasharray="none" d="M4557.216 1716.518L4322.021 2791.162L4083.172 1716.518Z" />
+    <path stroke-dasharray="none" d="M3519.27 1716.518L3284.075 2791.162L3045.225 1716.518Z" />
+    <path stroke-dasharray="none" d="M2481.323 1716.518L2246.128 2791.162L2007.279 1716.518Z" />
+    <path stroke-dasharray="none" d="M3000.296 1716.518L2765.101 2791.162L2526.252 1716.518Z" />
+    <path stroke-dasharray="none" d="M4038.243 1716.518L3803.048 2791.162L3564.198 1716.518Z" />
+    <path stroke-dasharray="none" d="M1962.35 1716.518L1727.155 2791.162L1488.305 1716.518Z" />
+    <path stroke-dasharray="none" d="M924.404 1716.518L689.208 2791.162L450.359 1716.518Z" />
+    <path stroke-dasharray="none" d="M1443.377 1716.518L1208.182 2791.162L969.332 1716.518Z" />
+    <path stroke-dasharray="none" d="M3544.013 1767.612L3779.072 2837.195H3306.616Z" />
+    <path stroke-dasharray="none" d="M2506.066 1767.612L2741.125 2837.195H2268.67Z" />
+    <path stroke-dasharray="none" d="M1468.12 1767.612L1703.179 2837.195H1230.724Z" />
+    <path stroke-dasharray="none" d="M4321.394 626.155L4557.6 1685.268H4085.33Z" />
+    <path stroke-dasharray="none" d="M688.581 626.155L924.787 1685.268H452.518Z" />
+    <path stroke-dasharray="none" d="M2764.474 626.155L3000.68 1685.268H2528.411Z" />
+    <path stroke-dasharray="none" d="M3802.42 626.155L4038.627 1685.268H3566.357Z" />
+    <path stroke-dasharray="none" d="M2245.501 626.155L2481.707 1685.268H2009.437Z" />
+    <path stroke-dasharray="none" d="M3283.447 626.155L3519.653 1685.268H3047.384Z" />
+    <path stroke-dasharray="none" d="M1726.527 626.155L1962.734 1685.268H1490.464Z" />
+    <path stroke-dasharray="none" d="M1207.554 626.155L1443.761 1685.268H971.491Z" />
+    <path stroke-dasharray="none" d="M2222.152 564.59L1987.627 1624.718L1750.768 564.59Z" />
+    <path stroke-dasharray="none" d="M1184.206 564.59L949.68 1624.718L712.822 564.59Z" />
+    <path stroke-dasharray="none" d="M4298.045 564.59L4063.52 1624.718L3826.661 564.59Z" />
+    <path stroke-dasharray="none" d="M3260.098 564.59L3025.573 1624.718L2788.715 564.59Z" />
+    <path stroke-dasharray="none" d="M4062.986 1767.612L4298.045 2837.195H3825.59Z" />
+    <path stroke-dasharray="none" d="M3025.039 1767.612L3260.099 2837.195H2787.643Z" />
+    <path stroke-dasharray="none" d="M949.147 1767.612L1184.206 2837.195H711.75Z" />
+    <path stroke-dasharray="none" d="M1987.093 1767.612L2222.152 2837.195H1749.697Z" />
+    <path stroke-dasharray="none" d="M4533.482 1892.171V2837.195H4321.374Z" />
+    <path stroke-dasharray="none" d="M475.446 1892.171L687.554 2837.195H475.446Z" />
+    <path stroke-dasharray="none" d="M4533.482 564.59V1509.615L4321.374 564.59Z" />
+    <path stroke-dasharray="none" d="M475.446 564.59H687.554L475.446 1509.615Z" />
+  </g>
+  <g id="centerlines_score" fill="none" stroke="#00AA00" stroke-width="0.1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" />
+</svg>
